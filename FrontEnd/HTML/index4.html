@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day 5 </title>
+</head>
+<body>
+    <!-- html form concept -->
+     <!-- form tag : contain tags for display , label and get input  -->
+      <!-- from arttibute 
+        1. action : where a form data send
+        2. method : data is send which format like GET, POST, ect
+        3. autocomplete : pervious data is automatically filled
+        4. name : give a name to a form
+        5. <label> : diplay a information or give a desription about give a input box
+        6. <input> : get a input from a user 
+        7. <input> tag arttribute:
+           1. text : get a input in text format
+           2. email : get a input in email format
+           3. password : get a input in hide format
+           4.  tel : get a input in number but a teliphone number
+           5. number: get a input in number like a rollno, dob, starting and ending date 
+           6. ratio : get a input in a ratio button and select only one option from a group
+           7. checkbox : select multiple option is given
+           8. url: get a input in a URL format
+        8. requide : data is requide or improtant
+        9. placeholder : give a information about what is write inside a input box 
+        10.<textarea> tag : get a input in a multiple lines
+            1. message : get multiline message
+            2. rows : how many number of message in rows
+        11. <button> tag : create a clickable button 
+          1. submit: is send a data  
+          2.  save:  save data
+        12. other controls
+           1. dropdown
+           2. radio
+           3. checkbox
+        13. validation
+         1. minlength
+         2. maxlength
+         3. pattern
+         4. requide
+         5. placeholder
+
+
+ -->
+    <h1>---- Student Information ----</h1>
+    <form action="data.txt" method="get" autocomplete="on" >
+        <label for="Name">Name:</label>
+        <input type="text" name="name" id="name" placeholder="Full Name" required minlength="2">
+        <br>
+
+        <label for="Email">Email</label>
+        <input type="email" name="email" id="email" placeholder="Enter email id" required>
+        <br>
+
+        <label for="password">Password: </label>
+        <input type="password" name="password" id="password" placeholder="Enter password">
+        <br>
+
+        <label for="moblie No">Moblie No. :</label>
+        <input type="tel" name="phone" id="moblie no" placeholder="enter phone number" required >
+        <br>
+
+        <label for="Dob">DOB</label>
+        <input type="date" name="Dob" id="Dob" placeholder="Enter brith Date " required>
+        <br>
+
+        <label for="age ">Age</label>
+        <input type="number" name="age" id="age" min="1" max="120" placeholder="Enter your age" required>
+        <br>
+
+        <label for="gender">Gender</label>
+        <input type="radio" name="gender" value="Male">Male
+        <input type="radio" name="gender" value="Female">Female
+        <br>
+
+        <label for="course">course:</label>
+        <input type="text" name="course" id="course" placeholder="Enter course" required>
+        <br>
+
+        <label for="topic">Select Courses</label>
+        <select name="topic" id="topic">
+            <option value="">Choose one</option>
+            <option value="Python">Python</option>
+            <option value="html">HTML</option>
+            <option value="css">CSS</option>
+            <option value="Js">JAVASCRIPT</option>
+            <option value="react">React</option>
+        </select>
+        <br>
+
+        <label for="Top">Select Multiple</label>
+        <input type="checkbox" name="syllbus">frontEnd
+        <input type="checkbox" name="syllbus">Backend
+        <input type="checkbox" name="syllbus">Both 
+        <br>
+
+        <label for="URL ">Url</label>
+        <input type="url" name="url" id="url" placeholder="Enter url">
+        <br>
+
+        <label for="message">Suggetion</label><br>
+        <textarea name="message" rows="6" placeholder="your message" maxlength="500"></textarea>
+        <br>
+
+        <button type="submit">Submit</button>
+    </form>
+    
+</body>
+</html>

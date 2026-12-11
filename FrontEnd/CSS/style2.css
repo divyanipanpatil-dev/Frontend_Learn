@@ -1,0 +1,64 @@
+*, *::before, *::after{
+    box-sizing: border-box;
+}
+.card{
+    width: 300px;
+    /* padding: 20px; */
+    /* border: 2px solid #333; */
+    /* margin: 16px; */
+    color: black;
+    background-color: burlywood;
+}
+.card{
+    padding: 10px;
+    /* all sides */
+    padding: 10px 20px;
+    /* top/bottom , right/left */
+    padding: 10px 20px 5px 0;
+    /* top right bottom left */
+    padding: 60px 0;
+    /* vertical spacing added */
+}
+.card{
+    border: 2px solid #333;
+    border-radius: 8px;
+    /* make a circle on a square */
+    box-shadow: 0 4px 12px rgba(1, 1, 1, 1);
+     /*add shodow to the box  */
+}
+
+.card{
+    max-width: 900px;
+    /* use max-width instead of width */
+    min-height: 100px;
+    /* use min-height instead of height */
+}
+
+.card{
+    margin: 20px + 30px;  
+    /* vertical margin between siblings collapse(20px + 30px gives 30px, not 50px) */
+}
+.card{
+    display: block;
+}
+
+.box{
+    display: inline;
+    color: yellow;
+    background-color: black;
+    max-width: 500px;
+    min-height: 100px;
+    padding: 0 auto;
+    border: 2px solid #333;
+    border-radius: 8px;
+    box-sizing: border-box;
+    box-shadow: 0 4px 12px rgba(1, 1, 1, 0.1);
+    margin: 0 auto;
+}
+
+.card:hover{
+    color: blue;
+    transform: translateY(-4px);
+    /* lift effect */
+}
+

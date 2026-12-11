@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Personal site ">
+    <meta property="og:title " content="YOUR Name | Personal site">
+    <meta property="og:description" content="Web Project">
+    <meta property="og:image" content="image/cat.jpg">
+    <mata property="og:type" content="website"> 
+    <title>Day 7</title>
+</head>
+
+<body>
+    <!-- html concept -->
+     <!-- iframe tag : this use to add another frame , website, video own site -->
+    <iframe width="424" height="238" src="https://www.youtube.com/embed/6euYV6q3I5U"
+        title="Complete Placement Preparation: AI Full Stack Web Development + DSA + Aptitude | New SigmaX 2.0"
+        frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <details>
+        <summary>click to read more</summary>
+        <p>Hidden text appears here.</p>
+    </details>
+
+
+    <!-- scrset attribute : the browser pick the right file size -->
+    <br><br><br>
+    <img src="image/bg.jpg" 
+        srcset="image/cat.jpg 400w, image/bg.jpg 800w"
+        sizes="(max-width: 600px) 100vw, 400px "
+       alt="cat  image">
+
+       <br><br><br>
+<!-- <picture> tag : swaps images by screen size  -->
+       <picture>
+        <source media="(min-width:500px )" srcset="image/bg.jpg">
+        <img src="image/cat.jpg" alt="moive">
+       </picture>
+
+</body>
+
+</html>
