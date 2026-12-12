@@ -1,0 +1,34 @@
+/* flexbox */
+.nav{
+    display: flex;
+    /* flexbox lays out items in one direction(row or column) */
+    flex-direction: column;
+    /* top to bottom */
+    justify-content: space-between;
+    /* Content in main axis */
+    /* common values:
+       1. flex-start
+       2. flex-end
+       3. center
+       4. space-between
+       5. space-evenly
+       6. space-around  */
+    align-items: center;
+    /* cross axis */
+    gap: 24px;
+    /* spacing between items */
+    flex-wrap: wrap;
+    /* items squeeze onto one line */
+    flex: 1 1 250px;
+    /* sizing items or grow, shrink, starting width */
+    margin-left: auto;
+    /* pushing one item away */
+
+}
+.nav1{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    align-items: center;
+}
