@@ -1,0 +1,26 @@
+.page{
+    display: grid;
+    background-color: beige;
+    grid-template-areas: "header header"
+                         "main  sidebar"
+                         "footer footer";
+    grid-template-columns: 2fr 1fr;
+}
+
+header {
+    grid-area: header;
+    background-color: aquamarine;
+}
+main {
+    grid-area: main;
+    background-color: aqua;
+}
+sidebar{
+    grid-area: sidebar;
+    background-color:blueviolet;
+}
+
+footer{
+    grid-area: footer;
+    background-color: brown;
+}

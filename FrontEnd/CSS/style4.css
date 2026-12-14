@@ -1,0 +1,65 @@
+
+.gallery{
+    /* width: 200px; */
+    /* height: 100px; */
+    background-color: aqua;
+    color: black;
+    display: grid;
+    /* this control rows and columns */
+    /* grid-template-rows: repeat(3, 1fr);  */
+    /* 1fr : equal space all columns */
+    gap: 50px;
+    margin: 10px;
+    
+    /* grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); */
+    /* responsive grid with no media queries */
+    grid-template-columns: 500px 1fr;
+    grid-template-rows: 2fr 1fr;
+
+}
+.featured{
+    background-color: bisque;
+    grid-column: span 2;
+    /* takes two columns */
+}
+
+header{
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    color: yellowgreen;
+    background-color: black;
+}
+
+.card{
+    height: 100px;
+    width: 100px;
+    position: relative;
+    /* relative on parent but absolute child */
+    background-color: blue;
+}
+
+.badge{
+    height: 100px;
+    width: 200px;
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background-color: brown;
+}
+.sticky{
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background-color: chartreuse;
+    color: black;
+}
+
+.grid{
+    display: grid;
+    background-color: chocolate;
+    gap: 1.5rem;
+    margin: 10px;
+    grid-template-columns: 1fr;
+}
+
