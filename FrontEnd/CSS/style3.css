@@ -4,6 +4,8 @@
     /* flexbox lays out items in one direction(row or column) */
     flex-direction: column;
     /* top to bottom */
+    /* flex-direction: column-reverse; : dirction bottom to top */
+    /* flex-direction: row-reverse; : this direction right to left  */
     justify-content: space-between;
     /* Content in main axis */
     /* common values:
@@ -32,4 +34,9 @@
     flex-wrap: nowrap;
     justify-content: space-between;
     align-items: center;
+}
+.container{
+    display: flex;
+    flex-direction: column;
+    justify-content: ;
 }
