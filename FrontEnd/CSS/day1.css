@@ -48,3 +48,35 @@ a{
 #font-family{
     font-family: 'Times New Roman', Times, serif;
 }
+
+
+#line-height{
+    line-height: 2px;
+    text-align: left;
+}
+
+#uppercase{
+    text-transform: uppercase;
+}
+
+#lowercase{
+    text-transform: lowercase;
+}
+
+#cap{
+    text-transform: capitalize;
+}
+#px1{
+    font-size: 25px;
+    text-align: left;
+}
+
+#px2{
+    font-size: 2px;
+    text-align: left;
+    color: red;
+}
+#px3{
+    font-size: 50px;
+    text-align: left;
+}
