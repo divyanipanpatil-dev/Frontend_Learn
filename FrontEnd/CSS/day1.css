@@ -1,0 +1,50 @@
+h3{
+    color: red;
+}
+
+/* 
+selector {
+    Property:value;
+}
+*/
+
+*{
+    background-color: beige;
+    /* this universal selector */
+}
+
+#id{
+    color: aqua;
+}
+.class{
+    color:yellowgreen ;
+}
+
+p{
+    text-align: right;
+}
+#decor{
+    text-decoration: underline;
+}
+#decor1{
+    text-decoration: overline;
+}
+#decor2{
+    text-decoration: line-through;
+}
+
+a{
+    text-decoration: none;
+}
+#bold{
+    font-weight: bold;
+}
+#bolder{
+    font-weight: bolder;
+}
+#lighter{
+    font-weight: lighter;
+}
+#font-family{
+    font-family: 'Times New Roman', Times, serif;
+}

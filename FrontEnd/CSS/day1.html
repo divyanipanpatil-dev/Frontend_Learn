@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS</title>
+    <link rel="stylesheet" href="day1.css">
+    <style>
+        h2{
+            color: blue;
+        }
+    </style>
+</head>
+
+<body>
+    <!--CSS : Cascading style sheet -->
+    <!-- types of write a css 
+       1. inline css
+       2. internal css
+       3. external css: external files are linked using <link> tag -->
+    <h1 style="color: pink;">inline CSS</h1>
+    <h2>Internal CSS</h1>
+    <h3>External CSS</h1>
+    
+    <!-- color Property
+     1. color : used to set the color of foreground
+     2. background-color : set a background color -->
+
+     <!-- color Systeam
+      1.RGB : red:green:blue 
+            ex: rgb(255,0,0)=> Red color
+            ex: rgb(255,255,0)=> yellow color
+      2.Hex(Hexadecimal) : Hex have a 16 number 0 to 15 number (0 to 9 and A B C D F )
+            ex: #ff0000 => red
+            ex: #0000ff => blue -->
+
+    <!-- selectors
+      1. universal selector : *{..} or apply property all elements
+      2. element selector : element{...} or  Apply property to specific element
+      3. id selector : #{...} or apply property to unique element
+      4. class selector : .{ ..} or apply property to group of element 
+      -->
+      
+      <h1 id="id">Id selector</h1>
+      <h1 class="class">class selector</h1>
+
+    <!-- text Property
+     1 text-align : apply direction to the element left/center/right or by default left
+                    text alignment apply based on a parent element (div tag is a parent or p tag is child)
+                    ex: <div> <p>.....</p> </div>
+     2.text-decoration : underline/overline/line-through
+     3.font-weight : normal/bold/bolder/lighter or 100 to 900
+     4.font-family : arial or apply style to the heading   -->
+
+     <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nostrum adipisci ullam ex error dignissimos perspiciatis nulla, praesentium quidem officiis nisi numquam hic. Maiores nam tenetur alias ipsa aliquid doloremque similique!
+     Expedita quasi, non blanditiis excepturi eum fuga vitae commodi quidem rem necessitatibus totam laborum obcaecati veritatis, eaque accusamus voluptas. Ea libero quae id illum officiis, eaque eos dolores. Fugit, labore!
+     Optio non placeat illum quidem facilis. Error corporis eius nemo, officia numquam, ducimus libero magnam voluptas aliquam adipisci quod facere quibusdam cumque nam. In ipsa necessitatibus, earum voluptate officia eligendi.
+     Possimus dolore vitae quam dolorem in ducimus odit reiciendis dolores laboriosam doloremque quas dolorum ab id, dicta nihil expedita quod iusto nisi ut, perferendis et assumenda deserunt quibusdam consequatur. Porro!
+     Provident, libero fuga itaque corporis accusantium veritatis dolorem et distinctio commodi in animi suscipit numquam id beatae dolore nobis dolores officia natus reiciendis quod aliquid, totam assumenda enim unde. Molestiae!</p>
+
+     <h1 id="decor">underline</h1>
+     <br>
+     <h1 id="decor1">overline</h1>
+     <h1 id="decor2">line-throught</h1>
+     <a href="#home">text decoration use to remove a underline using text-decoration: none;  </a>
+
+     <h1 id="bold">bold</h1>
+     <h1 id="bolder">Bolder</h1>
+     <h1 id="lighter">Lighter</h1>
+
+     <h1 id="font-family">Font-Family</h1>
+     
+    </body>
+
+</html>
