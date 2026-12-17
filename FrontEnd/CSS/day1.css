@@ -80,3 +80,19 @@ a{
     font-size: 50px;
     text-align: left;
 }
+
+.box1{
+    height: 250px;
+    width: 300px;
+    background-color: yellow;
+    font-size: 10px;
+    color: green;
+}
+
+.box2{
+    height: 50px;
+    width: 50%;
+    background-color: green;
+    font-size: 10em;
+    color: yellowgreen;
+}

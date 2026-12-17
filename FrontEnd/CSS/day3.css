@@ -1,0 +1,70 @@
+
+div{
+    background-color: aqua;
+}
+
+span{
+    background-color: aqua;
+}
+
+.block{
+    display: inline;
+    background-color: beige;
+}
+
+.span{
+    display: block;
+    background-color: beige;
+}
+
+.box{
+    height: 100px;
+    width: 100px;
+    margin: 20px;
+    text-align: center;
+    display: inline;
+}
+.r{
+    background-color: red;
+}
+.g{
+    background-color: green;
+}
+.y{
+    background-color: yellow;
+}
+
+.Box{
+    height: 100px;
+    width: 100px;
+    margin: 20px;
+    text-align: center;
+    display: block;
+}
+
+.BOX{
+    height: 100px;
+    width: 100px;
+    margin: 20px;
+    text-align: center;
+    display: block;
+}
+
+.B{
+    height: 100px;
+    width: 100px;
+    margin: 20px;
+    text-align: center;
+    display: none;
+}
+
+.v{
+    height: 100px;
+    width: 100px;
+    margin: 20px;
+    text-align: center;
+}
+
+.Y{
+    visibility: hidden;
+}

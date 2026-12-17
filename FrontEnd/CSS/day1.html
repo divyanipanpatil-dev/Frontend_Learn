@@ -31,7 +31,10 @@
       1.RGB : red:green:blue 
             ex: rgb(255,0,0)=> Red color
             ex: rgb(255,255,0)=> yellow color
-      2.Hex(Hexadecimal) : Hex have a 16 number 0 to 15 number (0 to 9 and A B C D F )
+      2.RGBA : Alpha channel => set opacity color or set 0 is less(hide) opacity and 1 is more(complete show) opacity of color
+            ex: rgba(255,0,0,0.5) light red 0.5 is a opacity
+            ex: rgba(255,0,0,1) dark red 1 is a opacity of a color
+      3.Hex(Hexadecimal) : Hex have a 16 number 0 to 15 number (0 to 9 and A B C D F )
             ex: #ff0000 => red
             ex: #0000ff => blue -->
 
@@ -103,13 +106,23 @@
 
             <!-- units in css
       A. absolute unit
-         1. px : 96px = 1 inch = 2.5cm its is a smallest unit -->
+         1. px : 96px = 1 inch = 2.5cm its is a smallest unit
+      B. Relative unit
+         1. % : define a size as relative to as elements parent object
+         2. em : use to set text related property
+         3. rem(root em) : font size of root element
+         4. vh : relative to 1% viewport height
+         5. vw : relative to 1% viewport width  -->
             <br><br>
             <hr>
 
             <p id="px1">px</p>
             <p id="px2">px</p>
             <p id="px3">px</p>
+
+            <div class="box1">Box1: 10px
+                <div class="box2">Box2: 10em</div>
+            </div>
 </body>
 
 </html>
