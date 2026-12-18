@@ -1,0 +1,27 @@
+div{
+    display: inline-block;
+}
+.card{
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+    background-color: rgb(24, 138, 238);
+    background-image: url(../image/image8.png);
+    background-size: cover;
+
+}
+.card1{
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+    background-image: url(../image/image5.webp);
+    background-size: contain;
+}
+
+.card2{
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+    background-image: url(../image/image6.jpg);
+    background-size: auto;
+}
