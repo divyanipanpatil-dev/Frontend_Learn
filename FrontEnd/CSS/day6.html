@@ -1,12 +1,39 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>css</title>
+    <link rel="stylesheet" href="day6.css">
 </head>
+
 <body>
     <!-- FlexBox concept -->
-    
+    <!-- flexbox : flexible box layout or its a one dimensional layout for arranging items in rows or columns
+        1. display : flex; this held to apply all flex property
+        2. flex-direction : it set how flex item are placed in the flex container, along with axis and direction
+            1 row : By defualt
+            2 row-reverse : main axis direction right to left 
+            3 column : main axis is top to bottom direction 
+            4 column-reverse : bottom to top direction -->
+    <!-- flex property
+        1. justify content : aligement along the main axis (flex-start / flex-end / center / space-evenly / space-between / space-around)
+        2. align-content : aligement along the cross axis ()
+        3. flex items 
+            1 align-self : align individual along the cross axis (flex-start / flex-end / ect )
+            2 flex-grow : how much a flex item will grow relative to the rest of the items and space is available
+            3 flex-shrink : how much a flex item will shrink relative to the rest of the items and space is available-->
+    <h1>FlexBox</h1>
+    <div id="container">
+        <div class="box1">box1</div>
+        <div class="box2">box2</div>
+        <div class="box3">box3</div>
+        <div class="box4">box4</div>
+        <div class="box5">box5</div>
+    </div>
+
+
 </body>
+
 </html>
