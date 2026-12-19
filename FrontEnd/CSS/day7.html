@@ -1,11 +1,37 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>CSS</title>
+    <link rel="stylesheet" href="day7.css">
 </head>
+
 <body>
-    
+    <!-- Grid Layout : grid layout is two dimensional layout that content rowa and columns
+        1. grid-template-columns : this all items set in columns in size (1fr 1fr 1fr) shorthand (repeat(3,1fr))
+        2. grid-gap : give a gap to the items
+        3. grid-auto-rows : this set height of items
+        4. grid-auto-columns : this set a width of items 
+        5. grid-column-start :
+        6. grid-column-end :
+        7. grid-row-start :
+        8. grid-row-end : this all are held to change items position or place
+        9. column-gap : give a gap to the items in column
+        10. row-gap : give a gap tothe items in rows -->
+    <div id="container">
+        <div class="box1" id="item-1-container">
+            <div class="nested">inbox1</div>
+            <div class="nested">inbox2</div>
+            <div class="nested">inbox3</div>
+        </div>
+        <div class="box2" id="item-2">box 2</div>
+        <div class="box3">box 3</div>
+        <div class="box4">box 4</div>
+        <div class="box5">box 5</div>
+        <div class="box6">box 6</div>
+    </div>
 </body>
+
 </html>
