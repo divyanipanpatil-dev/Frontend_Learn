@@ -1,0 +1,30 @@
+div {
+    height: 500px;
+    width: 500px;
+    border: 2px solid black;
+}
+
+
+@media(max-width: 300px){
+    .media{
+        background-color: green;
+    }
+}
+
+@media(min-width:300px) and (max-width:400px){
+    .media{
+        background-color: pink;
+    }
+}
+
+@media(min-width:400px) and (max-width: 500px){
+    .media{
+        background-color: orange;
+    }
+}
+
+@media(min-width:500px){
+    .media{
+        background-color: blue;
+    }
+}
