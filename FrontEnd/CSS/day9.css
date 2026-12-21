@@ -1,4 +1,4 @@
-div {
+.media{
     height: 500px;
     width: 500px;
     border: 2px solid black;
@@ -27,4 +27,68 @@ div {
     .media{
         background-color: blue;
     }
+}
+
+.gallery{
+    background-color: antiquewhite;
+    display: grid;
+    grid-template-columns: 1fr;
+    /* phone : diplay 1 columns */
+}
+
+.card{
+    background-color: aliceblue;
+    height: 100px;
+    width: 100px;
+}
+
+/* tablet : diplay 2 columns  */
+
+@media(min-width:700px){
+    .gallery{
+        grid-template-columns: repeat(2,1fr);
+    }
+}
+
+/* desktop : display 3 columns*/
+
+@media(min-width:1024px){
+    .gallery{
+        grid-template-columns: repeat(3,1fr);
+    }
+}
+
+
+/* responsive heading  */
+h1{
+    font-size: clamp(2rem, 5vw, 3.5rem);
+}
+
+
+/* responsive image */
+img{
+    max-width: 50%;
+    height: auto;
+    display: block;
+}
+
+/* responsive navigation */
+
+.nav{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+@media(min-width: 700px){
+    .nav{
+        flex-direction: row;
+    }
+}
+
+/* fixed shape image */
+.card-img{
+    width: 50%;
+    aspect-ratio: 16/9;
+    object-fit: cover;
 }
