@@ -1,4 +1,7 @@
 
+html{
+    scroll-behavior: smooth;
+}
 div{
     height: 100px;
     width: 100px;
@@ -42,4 +45,44 @@ div:active{
     background-color: red;
     font-size: 50px;
     color: yellow;
+}
+
+
+/* CSS Variable : define once, reuse everywhere. change your whole theme in one place. */
+:root{
+    --primary: #4f46e5;
+    --bg: #f8fafc;
+    --text: #1e293b;
+    --redius: 12px;
+    --shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+body{
+    background: var(--bg);
+    color: var(--text);
+}
+
+button{
+    background: var(--primary);
+    border-radius: var(--redius);
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+button:hover{
+    background: #4338ca;
+    transform: translateY(-2px);
+}
+
+input:focus{
+    outline: 3px solid var(--primary);
+    outline-offset: 3px;
+}
+
+.section-title::after{
+    content: "";
+    display: block;
+    width: 6oopx;
+    height: 4px;
+    background: var(--primary);
+    margin-top: 8px;
+
 }
