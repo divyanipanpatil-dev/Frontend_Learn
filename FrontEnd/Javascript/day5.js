@@ -5,7 +5,7 @@ console.log(str);
 // 1. length of string
 console.log(str.length);
 
-// access specifc character from a srting
+// 2. access specifc character from a srting
 console.log(str[0]);
 console.log(str[1]);
 console.log(str[2]);
