@@ -27,4 +27,17 @@ console.log(querys);
 
 // DOM Manipulation properties
 // tagName : return tag for elemnt nodes
-// innerText : return the text content of the elemnt and all its children
+console.log("DOM Manipulation properties");
+console.log(query.tagName);
+// innerText : return the text content of the elemnt and all its children or change a context
+console.log(query.innerText = "abc");
+// innerHTML : return the plain text or html content is the elemnt
+console.log(query.innerHTML);
+// textContext : return textual content even for hidden elements
+console.log(heading.textcontext);
+
+
+// attribute  : het the attribute vaule
+console.log(
+heading.getAttribute(Attr));
+
