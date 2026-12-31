@@ -88,4 +88,6 @@ div.after(btn3);
 // deleting element from the DOM
 // node .appendchild() : adds a node to the end of the list of children of a specifiedparent node
  let Para = document.querySelector("p");
- Para.remove();
+ Para.remove();  //remove abc paragraph
+
+ 
