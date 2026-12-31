@@ -43,7 +43,7 @@ let currnt = "light";
 modebtn.addEventListener("click", () => {
     if (currnt === "light"){
         currnt = "dark";
-        body.classlist.add("dark");
+        body.classList.add("dark");
         body.classList.remove("light");
     }
     else{
